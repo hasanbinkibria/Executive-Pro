@@ -1,0 +1,36 @@
+/* 1. RESET AND BASE */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Segoe UI', Tahoma, sans-serif; background: #f0f2f5; display: block !important; }
+
+/* 2. TOP NAVIGATION */
+.top-nav { background: #1c2b39; color: white; height: 65px; width: 100%; position: sticky; top: 0; z-index: 9999; box-shadow: 0 2px 10px rgba(0,0,0,0.2); }
+.nav-container { display: flex; align-items: center; justify-content: space-between; height: 100%; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+.nav-logo { color: #fff; text-decoration: none; font-weight: bold; font-size: 22px; }
+
+/* 3. NAVIGATION LINKS */
+.nav-links { list-style: none; display: flex; margin: 0; padding: 0; height: 100%; }
+.nav-links li { height: 100%; position: relative; }
+.nav-links a, .dropbtn { 
+    background: none; border: none; color: #bdc3c7; padding: 0 20px; 
+    height: 100%; display: flex; align-items: center; text-decoration: none; 
+    font-size: 14px; cursor: pointer; transition: 0.2s; font-family: inherit;
+}
+.nav-links a:hover, .dropbtn:hover { color: white; background: rgba(255,255,255,0.1); }
+
+/* 4. DROPDOWN STYLING (The On-Click Part) */
+.dropdown-content { 
+    display: none; position: absolute; top: 65px; left: 0; 
+    background: white; min-width: 220px; box-shadow: 0 10px 25px rgba(0,0,0,0.15); 
+    border-radius: 0 0 8px 8px; border: 1px solid #ddd;
+}
+.dropdown-content a { color: #333 !important; padding: 12px 20px; height: auto; border-bottom: 1px solid #eee; display: block; width: 100%; }
+.dropdown-content a:hover { background: #f8f9fa !important; color: #007bff !important; }
+.show { display: block !important; }
+
+/* 5. MAIN CONTENT AREA (No sidebar margin) */
+.main-content { margin-left: 0 !important; padding: 40px 20px; max-width: 1200px; margin: 0 auto; width: 100%; }
+
+/* 6. COMPONENTS */
+.card { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); margin-bottom: 20px; width: 100%; }
+.nav-user { display: flex; align-items: center; color: #fff; font-size: 13px; }
+.logout-pill { background: #e74c3c; color: white !important; padding: 8px 15px !important; border-radius: 20px; text-decoration: none; margin-left: 10px; }
